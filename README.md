@@ -1,50 +1,23 @@
-<h1 align="center">Salaheddine Haidarah</h1>
+# Salaheddine Haidarah
 
-<p align="center">
-  <strong>Cybersecurity &amp; Cloud</strong><br>
-  Python · Java · APIs · Distributed Systems
-</p>
+**Final-year engineering student in Cybersecurity & Cloud Computing at ISMAGI.**
 
-<p align="center">
-  <a href="#featured-projects">Featured projects</a> ·
-  <a href="https://github.com/SalaheddineHaidarah?tab=repositories">All repositories</a>
-</p>
+I focus on cloud security, identity and access management (IAM), and infrastructure monitoring.
 
----
+**Seeking a six-month final-year (PFE) internship starting January or February 2027.**
 
-## About me
+## What I work on
 
-I'm focused on cybersecurity and cloud, with hands-on projects in Python, Java, and backend systems. My work here explores API development, machine learning workflows, and distributed applications.
+- **Network intrusion detection:** an academic lab using Snort 2.9, Kali Linux, VMware, and Wireshark, with custom detection rules and network traffic analysis.
+- **[MLOps Prediction API](https://github.com/SalaheddineHaidarah/mlops-projet):** Python model training, FastAPI serving, MLflow, and Docker.
+- **[Distributed Room Booking](https://github.com/SalaheddineHaidarah/reservation-salles-distribue-main):** Java services using REST, SOAP, RMI, TCP notifications, and MySQL.
 
-## Featured projects
+## Technical skills
 
-### [MLOps Prediction API](https://github.com/SalaheddineHaidarah/mlops-projet)
+**Security:** Snort, Nmap, Wireshark, Kali Linux  
+**Cloud & systems:** AWS, Azure, Linux, Windows Server, VMware  
+**Programming:** Python, Bash, PowerShell, Java, SQL
 
-An experimental machine learning service that serves a scikit-learn model through FastAPI. Includes model training and logging with MLflow, Docker configuration, and API tests.
+## Contact
 
-**Python · FastAPI · Pydantic · pandas · scikit-learn · MLflow · Docker**
-
-### [Distributed Room Booking](https://github.com/SalaheddineHaidarah/reservation-salles-distribue)
-
-A Java project for managing meeting-room reservations through REST, SOAP, RMI, and TCP interfaces. Includes real-time notifications, Swing clients, and MySQL storage.
-
-**Java · Jersey · JAX-WS · RMI · TCP sockets · Swing · MySQL**
-
-<sub>Archived project, retained as a reference for distributed systems work.</sub>
-
-## Technical foundation
-
-Technologies used across my projects:
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, Java, SQL |
-| APIs & services | FastAPI, REST, SOAP, Java RMI, TCP sockets |
-| Data & machine learning | MySQL, pandas, scikit-learn, MLflow |
-| Development tools | Git, GitHub Actions, Docker |
-
----
-
-<p align="center">
-  <a href="https://github.com/SalaheddineHaidarah?tab=repositories">Explore my work on GitHub</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/salaheddine-haidarah-887261223/) · Kénitra, Morocco
