@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Salaheddine Haidarah — Cybersecurity and Cloud</title>
+  <desc id="description">A black and mint profile banner with a shield and lock. Focus: Cloud Security, IAM, and Network Defense. Final-year engineering student at ISMAGI, Morocco.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070A0D"/>
+      <stop offset="1" stop-color="#0B1411"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#7EE7AA" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#7EE7AA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7EE7AA" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="320" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#background)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <ellipse cx="1010" cy="160" rx="260" ry="230" fill="url(#glow)"/>
+    <path d="M0 1H1200" stroke="#7EE7AA" stroke-opacity=".35" stroke-width="2"/>
+    <g fill="none" stroke="#7EE7AA" stroke-width="1" stroke-opacity=".19">
+      <path d="M838 80H882L904 102H926"/>
+      <path d="M852 232H888L916 204H941"/>
+      <path d="M1094 116H1122L1144 94H1200"/>
+      <path d="M1086 211H1135L1162 238H1200"/>
+      <path d="M867 73V247" stroke-opacity=".1"/>
+    </g>
+    <g fill="#7EE7AA" fill-opacity=".4">
+      <circle cx="838" cy="80" r="2.5"/>
+      <circle cx="852" cy="232" r="2.5"/>
+      <circle cx="1144" cy="94" r="2.5"/>
+      <circle cx="1162" cy="238" r="2.5"/>
+    </g>
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <path d="M72 49H111" stroke="#7EE7AA" stroke-width="3" stroke-linecap="round"/>
+      <text x="72" y="86" fill="#7EE7AA" font-size="13" font-weight="600" letter-spacing="3.1">CYBERSECURITY &amp; CLOUD</text>
+      <text x="69" y="151" fill="#E6EDF3" font-size="46" font-weight="700" letter-spacing="-1.2">Salaheddine Haidarah</text>
+      <text x="72" y="192" fill="#B7C9BF" font-size="20" font-weight="400">Cloud Security · IAM · Network Defense</text>
+      <path d="M72 240H779" stroke="#7EE7AA" stroke-opacity=".14"/>
+      <text x="72" y="270" fill="#91A99C" font-size="11.5" font-weight="500" letter-spacing="1.55">FINAL-YEAR ENGINEERING STUDENT · ISMAGI · MOROCCO</text>
+    </g>
+    <g stroke="#7EE7AA" stroke-linejoin="round">
+      <path d="M1010 64L1094 97V157C1094 208 1059 244 1010 265C961 244 926 208 926 157V97Z" fill="#0C1712" fill-opacity=".72" stroke-width="1.8" stroke-opacity=".75"/>
+      <path d="M1010 80L1080 108V157C1080 199 1051 229 1010 249C969 229 940 199 940 157V108Z" fill="none" stroke-width="1" stroke-opacity=".13"/>
+      <path d="M994 147V132A16 16 0 0 1 1026 132V147" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="982" y="147" width="56" height="47" rx="8" fill="#101F17" stroke-width="2"/>
+      <circle cx="1010" cy="166" r="3.3" fill="#7EE7AA" stroke="none"/>
+      <path d="M1010 169V177" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
