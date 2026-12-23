@@ -1,17 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title description">
-  <title id="title">Salaheddine Haidarah — Cybersecurity and Cloud</title>
-  <desc id="description">A centered profile banner with white lettering on a near-black to muted mint gradient.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+  <title id="hero-dark-title">Salaheddine Haidarah (Haidarah Salaheddine) — Cybersecurity, Cloud Security &amp; IAM</title>
+  <desc id="hero-dark-desc">Zero-Trust Security Console profile banner for Salaheddine Haidarah (Haidarah Salaheddine), final-year Cybersecurity and Cloud Computing engineering student at ISMAGI Rabat, Morocco.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#070A0D"/>
-      <stop offset=".5" stop-color="#0A1210"/>
-      <stop offset=".8" stop-color="#17372A"/>
-      <stop offset="1" stop-color="#365F4C"/>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A0D"/>
+      <stop offset="55%" stop-color="#0B120E"/>
+      <stop offset="100%" stop-color="#0E1D15"/>
     </linearGradient>
+    <linearGradient id="mintBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7EE7AA"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#7EE7AA" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="monoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3827"/>
+      <stop offset="100%" stop-color="#101A13"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7EE7AA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7EE7AA" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#7EE7AA" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27392E" stroke-width="0.65" stroke-opacity="0.4"/>
+    </pattern>
+    <clipPath id="hudClip">
+      <rect x="768" y="74" width="398" height="222" rx="12"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulseAnim 2.2s ease-in-out infinite; }
+      .spin-cw { transform-origin: 842px 198px; animation: rotCW 26s linear infinite; }
+      .spin-ccw { transform-origin: 842px 198px; animation: rotCCW 17s linear infinite; }
+      .scan { animation: scanY 5.5s ease-in-out infinite; }
+      @keyframes pulseAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes rotCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes rotCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes scanY { 0% { transform: translateY(-44px); } 50% { transform: translateY(198px); } 100% { transform: translateY(-44px); } }
+    </style>
   </defs>
-  <rect width="1200" height="240" fill="url(#background)"/>
-  <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
-    <text x="600" y="100" fill="#FFFFFF" font-size="50" font-weight="700" letter-spacing="-.8">Salaheddine Haidarah</text>
-    <text x="600" y="148" fill="#D2E1D8" font-size="20" font-weight="400">Cybersecurity Engineering · Cloud Security · Network Defense</text>
+
+  <!-- Outer Frame -->
+  <rect x="12" y="12" width="1176" height="306" rx="16" fill="url(#bgDark)" stroke="#27392E" stroke-width="1.5"/>
+  <rect x="12" y="12" width="1176" height="306" rx="16" fill="url(#gridDark)"/>
+  <rect x="28" y="12" width="1144" height="2.5" rx="1" fill="url(#mintBar)"/>
+
+  <!-- Console Title Bar -->
+  <line x1="12" y1="54" x2="1188" y2="54" stroke="#27392E" stroke-width="1"/>
+  <circle cx="36" cy="33" r="4.8" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="54" cy="33" r="4.8" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="72" cy="33" r="4.8" fill="#7EE7AA"/>
+  <text x="94" y="37" class="mono" font-size="11.2" fill="#A4B5A9" letter-spacing="0.3">IAM-CONSOLE // arn:aws:iam::ma-rabat:engineer/salaheddine-haidarah</text>
+
+  <!-- Live Status Pill -->
+  <rect x="866" y="21" width="300" height="24" rx="12" fill="#14291D" stroke="#4A775B" stroke-width="1"/>
+  <circle cx="884" cy="33" r="4" fill="#7EE7AA" class="pulse"/>
+  <text x="896" y="37" class="mono" font-size="10.6" font-weight="600" fill="#8BE4B0" letter-spacing="0.4">OPEN TO PFE · JAN–FEB 2027 · MOROCCO</text>
+
+  <!-- Monogram + Name Header -->
+  <rect x="46" y="78" width="60" height="60" rx="14" fill="url(#monoBg)" stroke="#4A775B" stroke-width="1.2"/>
+  <text x="76" y="117" text-anchor="middle" class="sans" font-size="25" font-weight="700" fill="#8BE4B0" letter-spacing="-1.5">SH</text>
+
+  <text x="124" y="96" class="mono" font-size="11.2" font-weight="600" fill="#7EE7AA" letter-spacing="1.8">// CYBERSECURITY · CLOUD SECURITY · IAM</text>
+  <text x="124" y="135" class="sans" font-size="37" font-weight="800" fill="#E8EFEA" letter-spacing="0.8">SALAHEDDINE HAIDARAH</text>
+  <rect x="46" y="154" width="688" height="1.5" rx="1" fill="url(#mintBar)" fill-opacity="0.65"/>
+
+  <text x="46" y="185" class="sans" font-size="16.5" font-weight="600" fill="#D2E1D8">Final-Year Cybersecurity &amp; Cloud Engineering Student @ ISMAGI Rabat</text>
+  <text x="46" y="213" class="mono" font-size="12" fill="#A4B5A9">ENSA Kénitra (LUS)  ·  ISTA Maamora Cloud (17.10/20)  ·  Kénitra / Rabat, MA</text>
+
+  <!-- Core Stack Chips -->
+  <g class="mono" font-size="9.8" font-weight="600">
+    <rect x="46" y="242" width="128" height="29" rx="6" fill="#101A13" stroke="#365A43"/>
+    <text x="110" y="260" text-anchor="middle" fill="#8BE4B0">AWS · AZURE · GCP</text>
+
+    <rect x="184" y="242" width="136" height="29" rx="6" fill="#101A13" stroke="#365A43"/>
+    <text x="252" y="260" text-anchor="middle" fill="#8BE4B0">SNORT · WIRESHARK</text>
+
+    <rect x="330" y="242" width="124" height="29" rx="6" fill="#101A13" stroke="#365A43"/>
+    <text x="392" y="260" text-anchor="middle" fill="#8BE4B0">IAM &amp; ZERO-TRUST</text>
+
+    <rect x="464" y="242" width="126" height="29" rx="6" fill="#101A13" stroke="#365A43"/>
+    <text x="527" y="260" text-anchor="middle" fill="#BDD5C5">DOCKER · FASTAPI</text>
+
+    <rect x="600" y="242" width="142" height="29" rx="6" fill="#101A13" stroke="#365A43"/>
+    <text x="671" y="260" text-anchor="middle" fill="#BDD5C5">LINUX · KALI · CISCO</text>
+  </g>
+
+  <text x="46" y="294" class="mono" font-size="10.5" fill="#6F8877" letter-spacing="0.6">MOTTO &gt; Understand the traffic. Secure the access. Document the work.</text>
+
+  <!-- Right Telemetry HUD -->
+  <rect x="768" y="74" width="398" height="222" rx="12" fill="#0B110D" fill-opacity="0.95" stroke="#27392E" stroke-width="1.2"/>
+  <g clip-path="url(#hudClip)">
+    <rect x="768" y="74" width="398" height="44" fill="url(#scanSweep)" class="scan"/>
+  </g>
+
+  <text x="788" y="98" class="mono" font-size="10.5" font-weight="600" fill="#7EE7AA" letter-spacing="1.2">PRINCIPAL TELEMETRY // VERIFIED</text>
+  <line x1="788" y1="109" x2="1146" y2="109" stroke="#27392E" stroke-width="1"/>
+
+  <!-- Radar & Shield -->
+  <circle cx="842" cy="198" r="52" fill="none" stroke="#7EE7AA" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="6 5" class="spin-cw"/>
+  <circle cx="842" cy="198" r="38" fill="none" stroke="#4A775B" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="3 6" class="spin-ccw"/>
+  <circle cx="842" cy="198" r="27" fill="#101A13" stroke="#27392E" stroke-width="1"/>
+  <path d="M 842 175 L 860 182 L 860 198 C 860 209 852 217 842 221 C 832 217 824 209 824 198 L 824 182 Z" fill="#7EE7AA" fill-opacity="0.14" stroke="#7EE7AA" stroke-width="1.8"/>
+  <path d="M 835 198 L 840 203 L 850 192" fill="none" stroke="#8BE4B0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Dossier Readouts -->
+  <g class="mono" font-size="11.2">
+    <text x="914" y="138" fill="#6F8877">USER  :</text>
+    <text x="972" y="138" fill="#E8EFEA" font-weight="600">SalaheddineHaidarah</text>
+
+    <text x="914" y="168" fill="#6F8877">ALIAS :</text>
+    <text x="972" y="168" fill="#BDD5C5">Haidarah Salaheddine</text>
+
+    <text x="914" y="198" fill="#6F8877">FOCUS :</text>
+    <text x="972" y="198" fill="#8BE4B0" font-weight="600">Cloud Security &amp; IAM</text>
+
+    <text x="914" y="228" fill="#6F8877">PFE   :</text>
+    <text x="972" y="228" fill="#7EE7AA" font-weight="600">6 Mo · Jan/Feb 2027</text>
+
+    <text x="914" y="258" fill="#6F8877">LANGS :</text>
+    <text x="972" y="258" fill="#D2E1D8">AR · FR · EN (C1)</text>
   </g>
 </svg>

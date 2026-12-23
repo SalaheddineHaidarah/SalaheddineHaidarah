@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-labelledby="tl-dark-title">
+  <title id="tl-dark-title">Academic &amp; Field Progression Timeline — Salaheddine Haidarah</title>
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27392E"/>
+      <stop offset="65%" stop-color="#4A775B"/>
+      <stop offset="100%" stop-color="#7EE7AA"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulseAnim 2.2s ease-in-out infinite; }
+      @keyframes pulseAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <!-- Container -->
+  <rect x="12" y="8" width="1176" height="210" rx="14" fill="#0B110D" stroke="#27392E" stroke-width="1.2"/>
+  <text x="34" y="34" class="mono" font-size="10.8" font-weight="600" fill="#7EE7AA" letter-spacing="1.4">// ENGINEERING &amp; FIELD PROGRESSION (2021 → 2027)</text>
+
+  <!-- Timeline Rail -->
+  <rect x="127" y="60.75" width="944" height="2.5" rx="1.25" fill="url(#railGrad)"/>
+
+  <!-- Node 1: ISTA -->
+  <circle cx="127" cy="62" r="7" fill="#0B110D" stroke="#4A775B" stroke-width="2.2"/>
+  <rect x="26" y="82" width="202" height="118" rx="10" fill="#101712" stroke="#27392E"/>
+  <text x="40" y="103" class="mono" font-size="10.5" font-weight="600" fill="#7EE7AA">2021 – 2023</text>
+  <text x="40" y="125" class="sans" font-size="14.5" font-weight="700" fill="#E8EFEA">ISTA Maamora</text>
+  <text x="40" y="145" class="sans" font-size="11.5" fill="#A4B5A9">DTS Cloud Computing</text>
+  <text x="40" y="163" class="sans" font-size="11.5" fill="#BDD5C5">Average: 17.10 / 20</text>
+  <text x="40" y="186" class="mono" font-size="9.5" fill="#6F8877">INFRASTRUCTURE · CLOUD</text>
+
+  <!-- Node 2: AUDIO GAMA x2 -->
+  <circle cx="363" cy="62" r="7" fill="#0B110D" stroke="#4A775B" stroke-width="2.2"/>
+  <rect x="262" y="82" width="202" height="118" rx="10" fill="#101712" stroke="#27392E"/>
+  <text x="276" y="103" class="mono" font-size="10.5" font-weight="600" fill="#7EE7AA">2023 &amp; 2024</text>
+  <text x="276" y="125" class="sans" font-size="14.5" font-weight="700" fill="#E8EFEA">AUDIO GAMA (×2)</text>
+  <text x="276" y="145" class="sans" font-size="11.5" fill="#A4B5A9">Cloud + Sys/Net Intern</text>
+  <text x="276" y="163" class="sans" font-size="11.5" fill="#BDD5C5">AWS · Cisco · Linux · Kali</text>
+  <text x="276" y="186" class="mono" font-size="9.5" fill="#6F8877">HOSTING · VULN ANALYSIS</text>
+
+  <!-- Node 3: ENSA Kénitra -->
+  <circle cx="599" cy="62" r="7" fill="#0B110D" stroke="#5B9571" stroke-width="2.2"/>
+  <rect x="498" y="82" width="202" height="118" rx="10" fill="#101712" stroke="#27392E"/>
+  <text x="512" y="103" class="mono" font-size="10.5" font-weight="600" fill="#7EE7AA">2023 – 2024</text>
+  <text x="512" y="125" class="sans" font-size="14.5" font-weight="700" fill="#E8EFEA">ENSA Kénitra</text>
+  <text x="512" y="145" class="sans" font-size="11.5" fill="#A4B5A9">LUS Systems Engineering</text>
+  <text x="512" y="163" class="sans" font-size="11.5" fill="#BDD5C5">Distributed Systems &amp; IT</text>
+  <text x="512" y="186" class="mono" font-size="9.5" fill="#6F8877">UNIVERSITY LICENSE</text>
+
+  <!-- Node 4: Chamila -->
+  <circle cx="835" cy="62" r="7" fill="#0B110D" stroke="#7EE7AA" stroke-width="2.2"/>
+  <rect x="734" y="82" width="202" height="118" rx="10" fill="#101712" stroke="#27392E"/>
+  <text x="748" y="103" class="mono" font-size="10.5" font-weight="600" fill="#7EE7AA">MAY – JUL 2025</text>
+  <text x="748" y="125" class="sans" font-size="14.5" font-weight="700" fill="#E8EFEA">Chamila</text>
+  <text x="748" y="145" class="sans" font-size="11.5" fill="#A4B5A9">Web Dev Intern</text>
+  <text x="748" y="163" class="sans" font-size="11.5" fill="#BDD5C5">Laravel · MySQL · Security</text>
+  <text x="748" y="186" class="mono" font-size="9.5" fill="#6F8877">E-COMMERCE · DELIVERY</text>
+
+  <!-- Node 5: ISMAGI + PFE 2027 (Active Highlight) -->
+  <circle cx="1071" cy="62" r="11" fill="#7EE7AA" fill-opacity="0.18" class="pulse"/>
+  <circle cx="1071" cy="62" r="6" fill="#7EE7AA"/>
+  <rect x="970" y="82" width="202" height="118" rx="10" fill="#122318" stroke="#4A775B" stroke-width="1.3"/>
+  <text x="984" y="103" class="mono" font-size="10.5" font-weight="700" fill="#8BE4B0">2024 – 2027 ● NOW</text>
+  <text x="984" y="125" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF">ISMAGI Rabat</text>
+  <text x="984" y="145" class="sans" font-size="11.5" fill="#D2E1D8">Cyber &amp; Cloud Engineer</text>
+  <text x="984" y="163" class="sans" font-size="11.5" fill="#8BE4B0" font-weight="600">Target: Cloud Sec / IAM PFE</text>
+  <text x="984" y="186" class="mono" font-size="9.5" fill="#7EE7AA">SNORT PFA · JAN/FEB 2027</text>
+</svg>

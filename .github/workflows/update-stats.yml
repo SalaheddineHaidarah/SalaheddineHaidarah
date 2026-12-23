@@ -1,0 +1,40 @@
+name: Update Static Profile Stats
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate-stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Stats Card (Static SVG)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=SalaheddineHaidarah&show_icons=true&bg_color=0b110d&border_color=27392e&title_color=7ee7aa&icon_color=8be4b0&text_color=e8efea&hide_border=false
+          path: assets/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Top Languages Card (Static SVG)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=SalaheddineHaidarah&layout=compact&langs_count=6&bg_color=0b110d&border_color=27392e&title_color=7ee7aa&text_color=e8efea&hide_border=false
+          path: assets/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated stats SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dark.svg assets/top-langs-dark.svg
+          git commit -m "chore: update static stats SVGs" || exit 0
+          git push
