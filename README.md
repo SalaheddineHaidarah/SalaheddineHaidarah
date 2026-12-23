@@ -91,30 +91,44 @@ My work connects **network intrusion detection (Snort 2.9 & Wireshark)**, **Linu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Real-Time Network Intrusion Detection (PFA)</h3>
-      <p>Isolated VMware security lab connecting Kali Linux, a target server, and a <strong>Snort 2.9 IDS</strong> sensor with custom detection rules. Simulated 4 attack scenarios (<strong>SSH, directory traversal, Nmap NSE, SMB</strong>), inspected traffic in <strong>Wireshark</strong>, and evaluated false positives / false negatives.</p>
-      <p><code>Snort 2.9</code> · <code>Wireshark</code> · <code>Kali Linux</code> · <code>Nmap NSE</code> · <code>VMware</code></p>
-      <p><a href="https://salaheddinehaidarah.github.io/#snort-lab"><strong>Read Case Study →</strong></a></p>
+      <h3>Centralized SIEM, Sysmon &amp; Snort IDS Lab</h3>
+      <p>End-to-end blue-team collector routing <strong>rsyslog (UDP/TCP 514)</strong>, <strong>Windows Sysmon JSON</strong>, and <strong>6 custom Snort 2.9 IDS signatures</strong> (ICMP, SYN scan, SSH brute force, webshell <code>cmd=</code>, PowerShell <code>.ps1</code>, <code>sqlmap</code>) with noise throttling and UTC <code>jq</code> attack correlation.</p>
+      <p><code>Snort 2.9</code> · <code>rsyslog</code> · <code>Sysmon</code> · <code>jq</code> · <code>PowerShell</code></p>
+      <p><a href="https://github.com/SalaheddineHaidarah/siem-centralized-logging-snort-sysmon"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://salaheddinehaidarah.github.io/#siem-lab"><strong>Case Study →</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>AWS Cloud Hosting &amp; Systems Infrastructure</h3>
-      <p>Two practical placements at <strong>AUDIO GAMA (2023 &amp; 2024)</strong>: deployed and hosted an Ubuntu web server on <strong>AWS</strong> with domain and SSH/WinSCP administration, followed by <strong>Cisco</strong> routing, <strong>Ubuntu / Red Hat / Windows Server 2019</strong> admin, fiber performance testing, and <strong>Kali Linux</strong> vulnerability analysis.</p>
-      <p><code>AWS</code> · <code>Ubuntu</code> · <code>Red Hat</code> · <code>Cisco</code> · <code>Kali Linux</code></p>
-      <p><a href="https://salaheddinehaidarah.github.io/#aws-hosting"><strong>Read Case Study →</strong></a></p>
+      <h3>Windows 10 DFIR &amp; Volatility 3 Memory Forensics</h3>
+      <p>Standards-aligned (<strong>NIST SP 800-86 / ISO 27037 / RFC 3227</strong>) live RAM &amp; pagefile acquisition with <strong>FTK Imager</strong>, SHA-256 chain of custody, <strong>Atomic Red Team (MITRE ATT&amp;CK)</strong> emulation, and <strong>Volatility 3</strong> triage (<code>pslist</code>, <code>netscan</code>, CSV <code>malfind</code>).</p>
+      <p><code>Volatility 3</code> · <code>FTK Imager</code> · <code>MITRE ATT&amp;CK</code> · <code>DFIR</code></p>
+      <p><a href="https://github.com/SalaheddineHaidarah/windows-dfir-memory-forensics"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://salaheddinehaidarah.github.io/#dfir-ram"><strong>Case Study →</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>MLOps Prediction API</h3>
-      <p>End-to-end Python workflow linking a <strong>scikit-learn</strong> classifier to a <strong>FastAPI</strong> serving layer with Pydantic validation, <strong>MLflow</strong> artifact tracking, <strong>Docker</strong> containerization, pytest suite, and <strong>GitHub Actions</strong> CI checks.</p>
-      <p><code>Python</code> · <code>FastAPI</code> · <code>MLflow</code> · <code>Docker</code> · <code>GitHub Actions</code></p>
-      <p><a href="https://github.com/SalaheddineHaidarah/mlops-projet"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://salaheddinehaidarah.github.io/#mlops"><strong>Case Study →</strong></a></p>
+      <h3>Black-Box Penetration Test — Stapler (CVSS v3.1)</h3>
+      <p>Structured 4-phase black-box audit (recon, enum, manual validation, remediation) uncovering <strong>7 findings</strong> (2 High, 2 Medium, 2 Low, 1 Info) across Samba anonymous read/write shares, active FTP, MySQL exposure, and SMB signing, with objective verification commands.</p>
+      <p><code>Nmap</code> · <code>enum4linux</code> · <code>smbclient</code> · <code>CVSS v3.1</code></p>
+      <p><a href="https://github.com/SalaheddineHaidarah/blackbox-pentest-stapler"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://salaheddinehaidarah.github.io/#pentest-stapler"><strong>Case Study →</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Distributed Room Reservation &amp; Full-Stack Web</h3>
-      <p>Multi-protocol <strong>Java 11</strong> distributed system combining <strong>REST (Jersey)</strong>, <strong>SOAP (JAX-WS)</strong>, <strong>RMI</strong>, <strong>TCP notifications</strong>, Swing UI, and MySQL — alongside a production <strong>Laravel &amp; MySQL</strong> e-commerce bookstore delivered at <strong>Chamila (2025)</strong>.</p>
-      <p><code>Java 11</code> · <code>REST / SOAP / RMI</code> · <code>Laravel</code> · <code>MySQL</code></p>
-      <p><a href="https://github.com/SalaheddineHaidarah/reservation-salles-distribue-main"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://salaheddinehaidarah.github.io/#distributed-booking"><strong>Case Study →</strong></a></p>
+      <h3>IoT Smart Home &amp; Smart Clinic MQTT Lab</h3>
+      <p>Cisco Packet Tracer topologies implementing <strong>WPA2-PSK/AES</strong> Wi-Fi, automated IoT safety/climate rules, authenticated <strong>MQTT Broker</strong> pub/sub &amp; <code>maison/#</code> wildcard telemetry, plus a production <strong>MQTTS/TLS 8883 + X.509 ACL</strong> hardening architecture.</p>
+      <p><code>MQTT</code> · <code>WPA2-AES</code> · <code>Cisco Packet Tracer</code> · <code>TLS</code></p>
+      <p><a href="https://github.com/SalaheddineHaidarah/iot-mqtt-smart-home-lab"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://salaheddinehaidarah.github.io/#iot-mqtt"><strong>Case Study →</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AWS Hosting, Snort PFA &amp; Systems Infrastructure</h3>
+      <p>ISMAGI PFA <strong>Snort 2.9 + Wireshark</strong> real-time attack detection lab alongside two <strong>AUDIO GAMA (2023 &amp; 2024)</strong> placements covering <strong>AWS Ubuntu web hosting</strong>, Cisco routing, RHEL/Windows Server 2019 admin, and Kali Linux vulnerability audits.</p>
+      <p><code>AWS</code> · <code>Snort</code> · <code>Wireshark</code> · <code>Cisco</code> · <code>Red Hat</code></p>
+      <p><a href="https://salaheddinehaidarah.github.io/#snort-lab"><strong>Snort PFA →</strong></a> &nbsp;·&nbsp; <a href="https://salaheddinehaidarah.github.io/#aws-hosting"><strong>AWS Case Study →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>MLOps Prediction API &amp; Distributed Java Booking</h3>
+      <p>Containerized <strong>FastAPI + scikit-learn + MLflow + Docker + GitHub Actions</strong> serving pipeline alongside a multi-protocol <strong>Java 11</strong> distributed system (<strong>REST, SOAP, RMI, TCP</strong>, Swing, MySQL) and a Laravel e-commerce platform (Chamila 2025).</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>Docker</code> · <code>Java 11</code> · <code>Laravel</code></p>
+      <p><a href="https://github.com/SalaheddineHaidarah/mlops-projet"><strong>MLOps Repo →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/SalaheddineHaidarah/reservation-salles-distribue-main"><strong>Java Repo →</strong></a></p>
     </td>
   </tr>
 </table>
